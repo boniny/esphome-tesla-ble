@@ -133,7 +133,7 @@ BINARY_SENSORS = [
     # VCSEC sensors
     {"id": "asleep", "name": "Asleep", "icon": "mdi:sleep"},
     {"id": "user_present", "name": "User Present", "icon": "mdi:account-check", "device_class": "occupancy"},
-    {"id": "charger", "name": "Charger", "icon": "mdi:power-plug", "device_class": "plug"},
+    {"id": "charger", "name": "Plugged In", "icon": "mdi:power-plug", "device_class": "plug"},
     
     # Drive sensors
     {"id": "parking_brake", "name": "Parking Brake", "icon": "mdi:car-brake-parking"},
